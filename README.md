@@ -12,7 +12,32 @@
 
 <p style="font-size: 10px;" align="left" >
   
-Hi! I'm **Pedro Ribeiro**, an 18-year-old tech enthusiast from Brazil, passionate about technology, gaming, anime, and hardware. I'm an aspiring software developer and incoming **Systems Analysis and Development student at UNOESTE/FIPP (2027)**, with hands-on experience in PC building and maintenance. My focus is **Frontend Development** using JavaScript, CSS, and Bootstrap, alongside Python, C, Lua, and ongoing projects with Node.js, RESTful APIs, and PostgreSQL. Driven by curiosity and problem-solving, I aim to specialize in **Software Engineering and Cybersecurity**, eventually becoming an Ethical Hacker.
+
+<details open>
+  <summary>🇺🇸 English</summary>
+
+Hi! I'm **Pedro Ribeiro**, an 18-year-old tech enthusiast from Brazil, passionate about technology, gaming, anime, and hardware.
+
+I'm an aspiring software developer and incoming **Systems Analysis and Development student at UNOESTE/FIPP (2027)**, with hands-on experience in PC building and maintenance.
+
+My focus is **Frontend Development** using JavaScript, CSS, and Bootstrap, alongside Python, C, Lua, and ongoing projects with Node.js, RESTful APIs, and PostgreSQL.
+
+Driven by curiosity and problem-solving, I aim to specialize in **Software Engineering and Cybersecurity**, eventually becoming an Ethical Hacker.
+
+</details>
+
+<details>
+  <summary>🇧🇷 Português</summary>
+
+Olá! Sou **Pedro Ribeiro**, um entusiasta de tecnologia de 18 anos, brasileiro e apaixonado por tecnologia, jogos, animes e hardware.
+
+Sou um aspirante a desenvolvedor de software e futuro estudante de **Análise e Desenvolvimento de Sistemas na UNOESTE/FIPP (2027)**, com experiência prática em montagem e manutenção de computadores.
+
+Meu foco é o **Desenvolvimento Front-end**, utilizando JavaScript, CSS e Bootstrap, além de conhecimentos em Python, C, Lua e projetos em andamento com Node.js, APIs RESTful e PostgreSQL.
+
+Movido pela curiosidade e pela resolução de problemas, pretendo me especializar em **Engenharia de Software e Cibersegurança**, com o objetivo de me tornar um Hacker Ético.
+
+</details>
 
 </p>
 
