@@ -89,17 +89,15 @@ Movido pela curiosidade e pela resolução de problemas, pretendo me especializa
 
 ###
 
-<h3>Certificates:</h3>  
-
-<a href="https://github.com/PedroA08/Certificados">
-  <img src="./certificados.svg" alt="Meus Certificados" width="340">
-</a>
-
-<div data-importer="music" align="right">
-  <a href="https://open.spotify.com/user/31f4sxsyhg323tfwastxilnsq3yq">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=31f4sxsyhg323tfwastxilnsq3yq&count=3&unique=false" alt="Spotify recently played"  />
-  
+<div data-importer="music">
+  <p align="left">
+    <a href="https://github.com/PedroA08/Certificados"><img src="https://github.com/user-attachments/assets/820582b6-7d35-4b71-8b30-1f32fff3c79f" alt="Meus Certificados" width="45%"></a>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://open.spotify.com/user/31f4sxsyhg323tfwastxilnsq3yq"><img src="https://spotify-recently-played-readme.vercel.app/api?user=31f4sxsyhg323tfwastxilnsq3yq&count=1&unique=false" alt="Spotify recently played" width="47%"></a>
+  </p>
 </div>
+
+<br clear="both">
 
 ###
 
