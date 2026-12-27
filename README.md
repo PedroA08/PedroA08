@@ -18,7 +18,7 @@
 
 Hi! I'm **Pedro Ribeiro**, an 18-year-old tech enthusiast from Brazil, passionate about technology, gaming, anime, and hardware.
 
-I'm an aspiring software developer and incoming **Systems Analysis and Development student at UNOESTE/FIPP (2027)**, with hands-on experience in PC building and maintenance.
+I'm an aspiring software developer and an incoming **Systems Analysis and Development student at UNOESTE/FIPP (2027)**, with hands-on experience in PC building and maintenance.
 
 My focus is **Frontend Development** using JavaScript, CSS, and Bootstrap, alongside Python, C, Lua, and ongoing projects with Node.js, RESTful APIs, and PostgreSQL.
 
@@ -79,6 +79,8 @@ Movido pela curiosidade e pela resolução de problemas, pretendo me especializa
   <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="nodejs logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="postgresql logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp logo"  />
   <img width="12" />
