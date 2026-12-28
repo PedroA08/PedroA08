@@ -42,11 +42,16 @@ Movido pela curiosidade e pela resolução de problemas, pretendo me especializa
 </p>
 
 ***
+<div>
+  
+  [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=PedroA08&layout=compact&langs_count=5&theme=aura)](https://github-stats-extended.vercel.app/api/top-langs?username=PedroA08&layout=compact&langs_count=5&theme=aura)
+  
+</div>
 
 <h3>My Stack:</h3>
 
 <p> 
-  
+
 ***Front-end***
 
 </p>
@@ -65,7 +70,7 @@ Movido pela curiosidade e pela resolução de problemas, pretendo me especializa
   <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=jquery" height="40" alt="jquery logo"  />
-</div>
+
 
 <p>
 
@@ -87,11 +92,7 @@ Movido pela curiosidade e pela resolução de problemas, pretendo me especializa
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" height="40" alt="lua logo"  />
 </div>
 
-<br clear="both">
 
-<div data-importer="stats" align="right">
-  <img src="https://raw.githubusercontent.com/PedroA08/PedroA08/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=10&theme=omni&hide_border=false&order=2" height="140" alt="languages graph"  />
-</div>
 
 ###
 
