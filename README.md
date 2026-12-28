@@ -5,6 +5,7 @@
 <div align="left">
 
   [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=30&letterSpacing=&duration=4933&pause=1000&color=6f5f84&center=true&vCenter=true&width=500&lines=Hello%2C+Hello!+;I'm+Pedro+be+very+welcome!+☆)](https://git.io/typing-svg)
+  
 
 </div>
 
@@ -42,11 +43,6 @@ Movido pela curiosidade e pela resolução de problemas, pretendo me especializa
 </p>
 
 ***
-<div>
-  
-  [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=PedroA08&layout=compact&langs_count=5&theme=aura)](https://github-stats-extended.vercel.app/api/top-langs?username=PedroA08&layout=compact&langs_count=5&theme=aura)
-  
-</div>
 
 <h3>My Stack:</h3>
 
@@ -102,7 +98,7 @@ Movido pela curiosidade e pela resolução de problemas, pretendo me especializa
 
 <div data-importer="music">
   <p align="left">
-    <a href="https://github.com/PedroA08/Certificados"><img src="https://github.com/user-attachments/assets/820582b6-7d35-4b71-8b30-1f32fff3c79f" alt="Meus Certificados" width="45%"></a>
+    <a href="https://github.com/PedroA08/Certificados"><img src="https://github.com/user-attachments/assets/820582b6-7d35-4b71-8b30-1f32fff3c79f" alt="Meus Certificados" width="40%"></a>
     &nbsp;&nbsp;&nbsp;&nbsp;
     <a href="https://open.spotify.com/user/31f4sxsyhg323tfwastxilnsq3yq"><img src="https://spotify-recently-played-readme.vercel.app/api?user=31f4sxsyhg323tfwastxilnsq3yq&count=1&unique=false" alt="Spotify recently played" width="47%"></a>
   </p>
