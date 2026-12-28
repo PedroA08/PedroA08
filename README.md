@@ -87,6 +87,14 @@ Movido pela curiosidade e pela resolução de problemas, pretendo me especializa
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" height="40" alt="lua logo"  />
 </div>
 
+<br clear="both">
+
+<div data-importer="stats" align="right">
+  <img src="https://raw.githubusercontent.com/PedroA08/PedroA08/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=10&theme=omni&hide_border=false&order=2" height="140" alt="languages graph"  />
+</div>
+
+###
+
 ***
 
 ###
